@@ -7,22 +7,21 @@ This portfolio contains all tasks completed during my internship.
 ---
 
 ## 🔹 Task 1 – Data Cleaning & Wrangling
-https://github.com/jaitrisri/ApexPlanet_Task1
+https://github.com/raji19735/Apexplanet-Task-1
 
 ---
 
 ## 🔹 Task 2 – Exploratory Data Analysis
-https://github.com/jaitrisri/ApexPlanet_Task2
+https://github.com/raji19735/Apexplanet-Task-2
 
 ---
 
 ## 🔹 Task 3 – Dashboard Development
-https://github.com/jaitrisri/ApexPlanet_Task3
-
+https://github.com/raji19735/Apexplanet-Task-3
 ---
 
 ## 🔹 Task 4 – Data Storytelling & Statistical Validation
-https://github.com/jaitrisri/APEXPLANET_TASK4
+https://github.com/raji19735/Apexplanet-Task-4
 
 ---
 
